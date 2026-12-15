@@ -202,7 +202,7 @@ body {
   font-family: var(--font-mono);
   font-size: 0.8125rem;
   color: var(--muted);
-  white-space: nowrap;
+  text-align: right;
 }
 
 .cv-project {
